@@ -1,0 +1,5 @@
+{
+  "name": " A.I.R.S. Dashboard for sih",
+  "description": "A dashboard for the Autonomous Indian Rail Sentinel (A.I.R.S.), a self-contained, intelligent monitoring device for continuous, contactless surveillance of railway infrastructure.",
+  "requestFramePermissions": []
+}
